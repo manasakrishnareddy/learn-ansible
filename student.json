@@ -1,0 +1,30 @@
+{
+    "first_name": "Manasa Krishna",
+    "last_name": "Tambireddy",    
+    "DOB": "2000-01-01",
+    "Address":[
+        {
+            "type": "Temporary",
+            "door": "123",
+            "street": "BMR Nagar",
+            "city": "Naidupet",
+            "district": "SPSR Nellore",
+        "state": "Andhra Pradesh",
+        "Pincode": "524126"
+    },
+    {
+         "type": "Permanent",
+        "door": "456",
+        "street": "Another Street",
+        "city": "Another City",
+        "district": "Another District",
+        "state": "Another State",
+        "Pincode": "524126"
+    }
+    ],
+    "Skills": {
+        "OS": "Linux",
+        "IDE": "VScode",
+        "CM":" Ansible"
+    }
+}

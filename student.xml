@@ -1,0 +1,13 @@
+<student>
+    <firstname>Manasa Krishna</firstname>   
+    <lastname>Tambireddy</lastname>
+    <DOB> 2000-12-12</DOB>
+    <Address> 
+        <door>123</door>
+        <street>BMR Nagar</street>
+        <city>Naidupet</city>
+        <district>SPSR Nellore</district>
+        <state>Andhra Pradesh</state>
+        <Pincode>524126</Pincode>
+    </Address>
+</student>
