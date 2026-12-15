@@ -1,0 +1,15 @@
+- name: demo on variables
+  hosts: local
+  connection: local
+  vars:
+    property: "10 Acres"
+  tasks:
+    - name: printing message using variables 
+      debug:
+        msg: "The property is {{ property }} from father"
+
+    - name: printing message using variables for 2nd time 
+      vars:
+        property: "20 Acres"  
+      debug:
+        msg: "The property is {{ property }} from father"
