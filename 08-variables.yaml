@@ -11,4 +11,4 @@
   tasks:
     - name: printing confidential information 
       debug:
-        msg: "Hi i am learning {{ username }} from {{ password }}"   
+        msg: "Username: {{ username }}, Password: {{ password }}"   
