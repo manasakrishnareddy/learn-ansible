@@ -1,5 +1,5 @@
 - name: printing greeting message 
-  hosts:local
+  hosts: local 
   connection: local
   tasks:
     - name: printing greeting message using variables 
