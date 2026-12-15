@@ -1,0 +1,7 @@
+- name: printing greeting message 
+  hosts:local
+  connection: local
+  tasks:
+    - name: printing greeting message using variables 
+      debug:
+        msg: "Hi {{ person_name }}"
