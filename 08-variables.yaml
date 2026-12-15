@@ -1,0 +1,14 @@
+- name: variables from prompt
+  hosts: local
+  connection: local
+  vars_prompt:
+    - name: username
+      prompt: "Please enter the user name"
+      private: false
+    - name: password
+      prompt: "Please enter the password"
+      private: false
+  tasks:
+    - name: printing confidential information 
+      debug:
+        msg: "Hi i am learning {{ username }} from {{ password }}"   
