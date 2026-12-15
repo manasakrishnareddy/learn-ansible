@@ -1,0 +1,6 @@
+-name: demo
+  hosts: local
+  connection: local
+  tasks:
+    - name: print hello world
+      ansible.builtin.debug:
