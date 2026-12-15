@@ -1,0 +1,6 @@
+- name: variables from inventory file
+  hosts: frontend
+  tasks:
+    - name: printing message using variables from inventory file 
+      debug:
+        msg: "Hi i am learning {{ course }} from {{ trainer }}"
