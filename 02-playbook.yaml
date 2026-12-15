@@ -1,4 +1,4 @@
--name: demo on debug
+- name: demo on debug
   hosts: local
   connection: local
   tasks:
