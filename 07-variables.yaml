@@ -4,10 +4,8 @@
   vars_files:
     - course.yaml
   tasks:
-    - name: print course information 
-      debug:
-        msg: "Hi i am learning {{ course }} from {{ trainer }}"
+  - name: print course information 
+    debug:
+      msg: "Hi i am learning {{ course }} from {{ trainer }}"
 
-    - name: printing message using variables for 2nd time 
-      debug:
-        msg: "The property is {{ property }} from father"
+    
