@@ -18,4 +18,4 @@
 
      - name: Convert list into string using join filter
       debug:
-        msg: "Full name is {{ names | join }}"
+        msg: "Full name is {{ names | join('') }}"
