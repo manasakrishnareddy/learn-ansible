@@ -1,0 +1,12 @@
+- name: shell vs command
+  hosts: localhost
+  connection: local
+  become: yes
+  tasks:
+    - name: test command module
+      command: cat /etc/passwd | grep ec2-user
+      register: ec2_user_output
+
+    - name: print output
+      debug:
+        msg: "ec2-user output: {{ ec2_user_output }}"
