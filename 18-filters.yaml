@@ -8,7 +8,6 @@
       debug:
         msg: "Topics are {{ topics | split(',') }}"
 
-    - name: Convert string to list
+    - name: Convert string to list using trim filter
       debug:
-        msg: "Topics are {{ topics.split(',') }}"
-    
+        msg: "Topics are {{ topics.split(',') | trim }}"
