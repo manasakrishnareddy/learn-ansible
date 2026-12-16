@@ -6,9 +6,19 @@
   tasks:
     - name: check if number is even or odd
       debug:
-        msg: |
-          {% if number % 2 == 0 %}
-            The number {{ number }} is even.
-          {% else %}
-            The number {{ number }} is odd.
-          {% endif %}
+        msg: "Given number {{ number }} is even."
+      when: number % 2 == 0
+    
+    - name: check if number is even or odd
+      debug:
+        msg: "Given number {{ number }} is odd."
+      when: number % 2 == 1
+
+    # - name: check if number is even or odd
+    #   debug:
+    #     msg: |
+    #       # {% if number % 2 == 0 %}
+    #       #   The number {{ number }} is even.
+    #       # {% else %}
+    #       #   The number {{ number }} is odd.
+    #       # {% endif %}
