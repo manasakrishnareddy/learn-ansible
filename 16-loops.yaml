@@ -7,11 +7,10 @@
       - nginx
       - mysql
       - git
-  
-    tasks:
-      - name: install packages
-        package:
-          name: "{{ item }}"
-          state: present
-        loop: packages
+  tasks:
+    - name: install packages
+      package:
+        name: "{{ item }}"
+        state: present
+      loop: packages
         
