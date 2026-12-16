@@ -16,6 +16,6 @@
       debug:
         msg: "Topics are {{ topics.split(',') | trim }}"
 
-     - name: Convert list into string using join filter
+    - name: Convert list into string using join filter
       debug:
         msg: "Full name is {{ names | join('') }}"
