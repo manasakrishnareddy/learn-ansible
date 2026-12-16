@@ -5,6 +5,9 @@
     course: "Ansible...!"
     trainer: "John Doe"
   tasks:
-    - name: print hello world
-      debug:
+    - name: printing message using variables 
+        debug:
+        msg: "Hi i am learning {{ course }} from {{ trainer }}"
+    - name: printing message using variables 
+        debug:
         msg: "Hi i am learning {{ course }} from {{ trainer }}"

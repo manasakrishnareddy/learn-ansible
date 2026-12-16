@@ -1,0 +1,7 @@
+- name: print facts
+  hosts: local
+  connection: local
+  tasks:
+    - name: printing facts using ansible_facts 
+      debug:
+        msg: "Hi {{ ansible_facts }}"
