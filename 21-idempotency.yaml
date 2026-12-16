@@ -1,0 +1,10 @@
+- name: Create user
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+    - name: Check user 
+      user:
+        name: roboshop
+
+   

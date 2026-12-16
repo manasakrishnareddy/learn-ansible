@@ -28,4 +28,4 @@
     
     - name: Convert string to uppercase using upper filter
       debug:
-        msg: "Course is {{ course1 | upper }}"
+        msg: "Course is {{ course1 | upper }}"a
