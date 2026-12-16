@@ -3,7 +3,7 @@
   connection: local
   vars:
     course_name: "AIops with DevsecOps on aws"
-    course_author: "John Doe"
+   
     course_duration_in_hours: 150
     is_live_sessions: true
     topics:
@@ -21,9 +21,8 @@
       debug:
         msg: |
           Course Name: {{ course_name }} : {{course_name | type_debug}}
-          Course Author: {{ course_author }}
-          Course Duration in Hours: {{ course_duration_in_hours }}
-          Is Live Sessions: {{ is_live_sessions }}
-          Topics: {{ topics }}
-          More Details: {{ more_details }}
-          Exact Duration in Months: {{ exact_duration_in_months }}
+          Course Duration in Hours: {{ course_duration_in_hours }}: {{course_duration_in_hours | type_debug}}
+          Is Live Sessions: {{ is_live_sessions }}: {{is_live_sessions | type_debug}}
+          Topics: {{ topics }}: {{topics | type_debug}}
+          More Details: {{ more_details }}: {{more_details | type_debug}}
+          Exact Duration in Months: {{ exact_duration_in_months }}: {{exact_duration_in_months | type_debug}}
