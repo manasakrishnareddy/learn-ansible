@@ -11,3 +11,12 @@
     - name: print output
       debug:
         msg: "ec2-user output: {{ ec2_user_output }}"
+      
+    - name: get the files
+      #command: ls -la > /tmp/files.txt
+      shell: ls -la > /tmp/files.txt
+      register: file_list
+
+    - name: print file list
+      debug:
+        msg: "File list: {{ file_list }}"
