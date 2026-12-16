@@ -1,0 +1,15 @@
+- name: create users
+  hosts: localhost
+  connection: local
+  become: yes
+  tasks:
+    - name: Check roboshop user exists or not
+      command: id roboshop
+      register: user_result
+      ignore_errors: true
+
+    - name: print output
+      debug:
+        msg: "User result: {{ user_result }}"
+
+   
