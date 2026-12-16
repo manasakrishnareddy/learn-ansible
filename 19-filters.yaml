@@ -7,6 +7,7 @@
       - Manasa
       - Krishna
       - Reddy
+    course: ANSIBLE
   tasks:
     - name: Convert string to list
       debug:
@@ -19,3 +20,7 @@
     - name: Convert list into string using join filter
       debug:
         msg: "Full name is {{ names | join('') }}"
+        
+    - name: Convert string to lowercase using lower filter
+      debug:
+        msg: "Course is {{ course | lower }}"
