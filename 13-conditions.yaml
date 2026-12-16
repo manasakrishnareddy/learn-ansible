@@ -1,0 +1,14 @@
+- name: even or odd
+  hosts: localhost
+  connection: local
+  vars:
+    number: 10
+  tasks:
+    - name: check if number is even or odd
+      debug:
+        msg: |
+          {% if number % 2 == 0 %}
+            The number {{ number }} is even.
+          {% else %}
+            The number {{ number }} is odd.
+          {% endif %}
