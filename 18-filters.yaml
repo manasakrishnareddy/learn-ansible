@@ -7,5 +7,8 @@
     - name: Convert string to list
       debug:
         msg: "Topics are {{ topics | split(',') }}"
-    
+
+    - name: Convert string to list
+      debug:
+        msg: "Topics are {{ topics.split(',') }}"
     
