@@ -12,4 +12,6 @@
       debug:
         msg: "User result: {{ user_result }}"
 
-   
+    - name: create roboshop user
+      command: useradd roboshop
+      when: user_result.rc != 0
