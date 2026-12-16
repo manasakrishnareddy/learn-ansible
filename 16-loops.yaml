@@ -1,0 +1,17 @@
+- name: Install packages using loop
+  hosts: localhost
+  connection: local
+  become: yes
+  vars:
+    packages:
+      - nginx
+      - mysql
+      - git
+  
+    tasks:
+    - name: install packages
+      package:
+        name: "{{ item }}"
+        state: present
+      loop: packages
+        
