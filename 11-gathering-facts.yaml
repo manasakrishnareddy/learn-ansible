@@ -4,4 +4,4 @@
   tasks:
     - name: printing facts using ansible_facts 
       debug:
-        msg: "Hi {{ ansible_facts }}"
+        msg: "{{ ansible_facts }}"
