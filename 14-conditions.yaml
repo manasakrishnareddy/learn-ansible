@@ -1,0 +1,13 @@
+- name: Print Os is redhat or not
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: check if os is redhat?
+      debug:
+        msg: "OS is Redhat."
+      when: ansible_facts['os_family'] == "RedHat"
+    
+    - name: check if os is not redhat 
+      debug:
+        msg: "OS is not Redhat."
+      when: ansible_facts['os_family'] != "RedHat"
