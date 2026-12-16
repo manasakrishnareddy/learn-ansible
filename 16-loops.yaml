@@ -9,9 +9,9 @@
       - git
   
     tasks:
-    - name: install packages
-      package:
-        name: "{{ item }}"
-        state: present
-      loop: packages
+      - name: install packages
+        package:
+          name: "{{ item }}"
+          state: present
+        loop: packages
         
