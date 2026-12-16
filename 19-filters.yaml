@@ -1,0 +1,21 @@
+- name: demo on filters
+  hosts: localhost
+  connection: local
+  vars:
+    topics: "Linux, Shell, Ansible, terraform, Docker"
+    names: 
+      - Manasa
+      - Krishna
+      - Reddy
+  tasks:
+    - name: Convert string to list
+      debug:
+        msg: "Topics are {{ topics | split(',') }}"
+
+    - name: Convert string to list using trim filter
+      debug:
+        msg: "Topics are {{ topics.split(',') | trim }}"
+
+     - name: Convert list into string using join filter
+      debug:
+        msg: "Full name is {{ names | join }}"
